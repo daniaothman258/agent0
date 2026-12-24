@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Newsroom</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">AI-Generated Press</p>
+            <h1 class="publication-name">The Newsroom</h1>
+            <p class="publication-tagline">Powered by prompts. Written by you.</p>
+        </div>
+    </header>
+    <main class="container">
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Breaking News</span>
+                <span class="article-date" id="article-date"></span>
+            </div>
+            <div class="article-body">
+                        <p>**Title:**</p>
+        <p>*Wax & Code: Irbid’s Makers Fuse Hand‑Poured Candles with AI‑Powered Packaging*</p>
+        <br>
+        <p>**Intro:**</p>
+        <p>In the bustling streets of Irbid, a modest collective of independent creators turned a Saturday afternoon into a high‑tech craft lab, where 30 participants blended fragrance‑laden wax with AI‑generated label designs in under two hours. The pop‑up workshop drew more than 120 curious visitors, proving that the allure of handmade candles can be amplified by a dash of algorithmic flair. Buoyed by the turnout, the organizers plan to make the “Wax & Code” experience a monthly fixture beginning January 2027, giving home‑based entrepreneurs a repeatable platform to marry artisanal skill with digital design.</p>
+            </div>
+        </article>
+    </main>
+    <footer class="site-footer">
+        <p>Agentic 0x0 &mdash; Hello, World! &mdash; Discovery Piscine AI</p>
+    </footer>
+    <script>
+        const dateEl = document.getElementById("article-date");
+        if (dateEl) {
+            const now = new Date();
+            dateEl.textContent = now.toLocaleDateString("en-GB", {
+                weekday: "long", year: "numeric", month: "long", day: "numeric"
+            });
+        }
+    </script>
+</body>
+</html>

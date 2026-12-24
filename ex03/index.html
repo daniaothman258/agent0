@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Newsroom — Front Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">AI-Generated Press</p>
+            <h1 class="publication-name">The Newsroom</h1>
+            <p class="publication-tagline">Powered by prompts. Written by you.</p>
+        </div>
+    </header>
+    <main class="container">
+        <section class="articles-grid">
+                    <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Front Page</span>
+                <span class="article-date"></span>
+            </div>
+            <div class="article-body">
+                <p>Irbid Makers Fuse Wax and Code in Pop‑Up Candle Lab</p>
+                <p>A weekend of scent and circuitry turned a quiet Irbid street into a buzzing workshop where hand‑poured candles met AI‑generated labels. More than a hundred curious locals gathered to see how simple digital tools can amplify a craft that has long lived in home kitchens.</p>
+                <p>The event, organized by the independent maker collective “Crafted Futures,” opened its doors at 10 a.m. on Saturday. Within minutes, participants chose from three essential oil blends—lavender, sandalwood, and citrus—melted wax, and poured their own scented candles into reusable tins. While the wax set, laptops and tablets displayed a lightweight AI design app that suggested color palettes, typography, and layout for custom stickers.</p>
+                <p>In under two hours, each of the thirty hands‑on attendees walked away with a fully formed candle and a set of personalized, AI‑crafted stickers ready for printing. The rapid turnaround surprised many; “I never imagined I could design a label on the spot and have it look professional,” said one first‑time maker, scrolling through the generated mock‑ups.</p>
+                <p>The collective sees the pop‑up as a prototype for a larger vision. Starting in January 2027, they plan to host the workshop monthly, offering a low‑cost platform for home‑based entrepreneurs to prototype products, test branding, and connect with a supportive community. By pairing tactile creation with accessible digital tools, they hope to lower the barrier for artisans who want to scale without losing the personal touch.</p>
+                <p>As organizer Lina Al‑Haddad put it, “When a candle smells good and its label looks like it belongs on a boutique shelf, we’ve proved that creativity doesn’t have to choose between hand‑made and high‑tech.”</p>
+            </div>
+        </article>
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Satire</span>
+                <span class="article-date"></span>
+            </div>
+            <div class="article-body">
+                <p>Irbid Makers’ Bureau Unveils Candle‑AI Pop‑Up, Declares “Scented Compliance”</p>
+                <p>A collective of independent makers in Irbid announced a weekend pop‑up workshop that married handmade candle crafting with rudimentary AI design tools for packaging and labels. The event drew more than 120 visitors on Saturday, of which 30 participants completed scented candles and custom‑printed stickers in under two hours. Organizers have scheduled the workshop to recur monthly beginning January 2027 to bolster small home‑based businesses.</p>
+                <p>The local collective framed the initiative as a pilot compliance program, issuing a formal agenda that listed “hand‑crafted wax manipulation” alongside “AI‑assisted label generation” as mandatory agenda items. Attendance figures were logged with the precision of a census bureau, noting that over 120 individuals entered the venue, a number the organizers described as “statistically significant for pilot validation.”</p>
+                <p>During the session, participants were instructed to follow a step‑by‑step protocol that allocated exactly thirty minutes to wax melting, fifteen minutes to scent selection, and a further fifteen minutes to AI‑driven label creation. The AI tools were described as “simple” yet were treated as a regulatory technology, complete with a checklist for font size, color contrast, and compliance with “home‑based business aesthetics.”</p>
+                <p>The post‑event report, slated for internal circulation, confirmed that thirty makers produced their own scented candles and custom‑printed stickers within the two‑hour window. The collective’s leadership cited these results as evidence of “operational efficiency” and announced that the workshop will be institutionalised on a monthly basis starting in January 2027, with the explicit goal of supporting small home‑based enterprises.</p>
+                <p>As one of the organizers put it, “We are delighted that our modest AI tools have finally met the rigorous standards of artisanal candle production, and we look forward to scaling this model across the region.”</p>
+            </div>
+        </article>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <p>Agentic 0x0 &mdash; Front Page &mdash; Discovery Piscine AI</p>
+    </footer>
+    <script>
+        const now = new Date();
+        const formattedDate = now.toLocaleDateString("en-GB", {
+            weekday: "long", year: "numeric", month: "long", day: "numeric"
+        });
+        document.querySelectorAll(".article-date").forEach((el) => {
+            el.textContent = formattedDate;
+        });
+    </script>
+</body>
+</html>
